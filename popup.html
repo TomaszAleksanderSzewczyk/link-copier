@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Link Copier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🔗 Link Copier</h1>
+      <p class="tab-count">Loading...</p>
+    </div>
+
+    <div class="actions">
+      <button id="copy-all" class="btn btn-primary">
+        <span class="btn-icon">📋</span>
+        Copy All Links
+      </button>
+      <button id="copy-current-window" class="btn btn-secondary">
+        <span class="btn-icon">🪟</span>
+        Current Window Only
+      </button>
+    </div>
+
+    <div class="options">
+      <label class="checkbox-label">
+        <input type="checkbox" id="include-titles" />
+        <span class="checkmark"></span>
+        Include tab titles
+      </label>
+    </div>
+
+    <div id="toast" class="toast hidden">
+      ✅ Copied!
+    </div>
+
+    <div class="tab-list" id="tab-list"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
